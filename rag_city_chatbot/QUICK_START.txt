@@ -1,0 +1,54 @@
+🌍 RAG CITY CHATBOT - QUICK START FOR BEGINNERS
+================================================
+
+🚀 SUPER EASY WAY (No technical knowledge needed):
+
+1. Double-click "INSTALL_AND_RUN.bat"
+2. Wait for it to finish (5-10 minutes first time)
+3. Start chatting!
+
+OR
+
+1. Double-click "START_HERE.bat"
+2. Choose what you want to do from the menu
+3. Follow the instructions
+
+📋 WHAT YOU CAN DO:
+
+✅ Ask about restaurants: "What are the best restaurants in Paris?"
+✅ Ask about attractions: "Tell me about tourist attractions"
+✅ Switch cities: Type "switch Tokyo"
+✅ Get help: Type "help"
+✅ Exit: Type "quit"
+
+🎯 EXAMPLE CONVERSATION:
+
+[Paris] You: What are the best restaurants in Paris?
+🤖 Bot: Based on the available information about Paris, there are several excellent restaurants...
+
+[Paris] You: switch Tokyo
+✅ Switched to Tokyo!
+
+[Tokyo] You: What should I visit?
+🤖 Bot: Tokyo has many wonderful attractions and places to visit...
+
+[Tokyo] You: quit
+👋 Goodbye!
+
+🔧 IF SOMETHING GOES WRONG:
+
+1. Make sure Python is installed (download from python.org)
+2. Make sure you're in the D:\rag_city_chatbot folder
+3. Try running the .bat files as Administrator
+4. Check that all files are in the folder
+
+📞 NEED HELP?
+
+- Read SIMPLE_GUIDE.md for detailed instructions
+- Read OFFLINE_MODE.md for technical details
+- All files are in the same folder
+
+🎉 THAT'S IT! You now have a working AI chatbot!
+
+No coding required! No API keys needed! Just double-click and start chatting!
+
